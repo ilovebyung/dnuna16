@@ -3,6 +3,7 @@ import cv2
 import serial
 
 arduino = serial.Serial('/dev/ttyUSB0', 9600)
+# arduino = serial.Serial('/dev/ttyACM0', 9600)
 
 # Load YOLO11n (nano) model
 model = YOLO("yolo11n.pt")
